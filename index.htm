@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetLovers - Venta de Cachorros</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">🐾 PetLovers</h1>
+      <ul class="nav-menu">
+        <li><a href="#about">Nosotros</a></li>
+        <li><a href="#cachorros">Cachorros</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#recomendaciones">Consejos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <div class="nav-toggle">☰</div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" data-aos="fade-up">
+    <h2>Encuentra a tu mejor amigo</h2>
+    <p>Cachorros felices, saludables y listos para formar parte de tu familia 🐶</p>
+    <div class="hero-cta">
+      <a href="#cachorros" class="btn-primary">Ver cachorros</a>
+      <a href="https://wa.me/573001112233?text=Quiero%20agendar%20una%20visita" target="_blank" class="btn-secondary">Agendar visita</a>
+    </div>
+  </section>
+
+  <!-- SOBRE NOSOTROS -->
+  <section class="about" id="about" data-aos="fade-right">
+    <h2>Sobre Nosotros</h2>
+    <p>En <strong>PetLovers</strong> creemos en la crianza responsable. 
+      Todos nuestros cachorros están <b>vacunados, desparasitados y con revisión veterinaria</b>.
+      Nos importa su bienestar y que encuentren familias amorosas. ❤️</p>
+  </section>
+
+  <!-- CACHORROS DISPONIBLES -->
+  <section id="cachorros">
+    <h2 data-aos="fade-up">Cachorros Disponibles</h2>
+    <div class="grid">
+
+      <!-- CARD -->
+      <div class="card" data-aos="zoom-in" data-aos-delay="100">
+        <span class="badge">Nuevo 🐾</span>
+        <img src="https://cdn.pixabay.com/photo/2016/02/19/10/00/dog-1209621_640.jpg" alt="Labrador">
+        <h3>Labrador Retriever</h3>
+        <p>Edad: 2 meses</p>
+        <p>Vacunas: ✅</p>
+        <p class="precio">$1.200.000 COP</p>
+        <div class="card-actions">
+          <button class="btn-ver-detalles"
+            data-raza="Labrador Retriever"
+            data-edad="2 meses"
+            data-vacunas="Completas"
+            data-precio="$1.200.000"
+            data-cuidados="Necesita espacio para correr y mucho cariño ❤️"
+            data-imgs="https://cdn.pixabay.com/photo/2016/02/19/10/00/dog-1209621_640.jpg,https://cdn.pixabay.com/photo/2016/02/19/10/00/dog-1209621_1280.jpg">
+            Ver detalles
+          </button>
+          <a href="https://wa.me/573001112233?text=Me%20interesa%20el%20Labrador" target="_blank" class="btn-whatsapp-mini">💬</a>
+        </div>
+      </div>
+
+      <div class="card" data-aos="zoom-in" data-aos-delay="200">
+        <span class="badge">+ Vendido</span>
+        <img src="https://cdn.pixabay.com/photo/2017/09/25/13/12/dog-2785074_640.jpg" alt="Pug">
+        <h3>Pug Francés</h3>
+        <p>Edad: 3 meses</p>
+        <p>Vacunas: ✅</p>
+        <p class="precio">$1.000.000 COP</p>
+        <div class="card-actions">
+          <button class="btn-ver-detalles"
+            data-raza="Pug Francés"
+            data-edad="3 meses"
+            data-vacunas="Completas"
+            data-precio="$1.000.000"
+            data-cuidados="Se adapta perfecto a apartamentos y necesita paseos cortos 🐾"
+            data-imgs="https://cdn.pixabay.com/photo/2017/09/25/13/12/dog-2785074_640.jpg,https://cdn.pixabay.com/photo/2017/09/25/13/12/dog-2785074_1280.jpg">
+            Ver detalles
+          </button>
+          <a href="https://wa.me/573001112233?text=Me%20interesa%20el%20Pug" target="_blank" class="btn-whatsapp-mini">💬</a>
+        </div>
+      </div>
+
+      <div class="card" data-aos="zoom-in" data-aos-delay="300">
+        <span class="badge">Últimos 2</span>
+        <img src="https://cdn.pixabay.com/photo/2014/12/03/18/39/beagle-555404_640.jpg" alt="Beagle">
+        <h3>Beagle</h3>
+        <p>Edad: 4 meses</p>
+        <p>Vacunas: ✅</p>
+        <p class="precio">$950.000 COP</p>
+        <div class="card-actions">
+          <button class="btn-ver-detalles"
+            data-raza="Beagle"
+            data-edad="4 meses"
+            data-vacunas="Completas"
+            data-precio="$950.000"
+            data-cuidados="Son juguetones, curiosos y requieren paseos diarios 🐕"
+            data-imgs="https://cdn.pixabay.com/photo/2014/12/03/18/39/beagle-555404_640.jpg,https://cdn.pixabay.com/photo/2014/12/03/18/39/beagle-555404_1280.jpg">
+            Ver detalles
+          </button>
+          <a href="https://wa.me/573001112233?text=Me%20interesa%20el%20Beagle" target="_blank" class="btn-whatsapp-mini">💬</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODAL DETALLES -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <div class="modal-slider">
+        <img id="modalImg" src="" alt="Cachorro">
+      </div>
+      <h3 id="modalRaza"></h3>
+      <p><b>Edad:</b> <span id="modalEdad"></span></p>
+      <p><b>Vacunas:</b> <span id="modalVacunas"></span></p>
+      <p><b>Precio:</b> <span id="modalPrecio"></span></p>
+      <p><b>Cuidados:</b> <span id="modalCuidados"></span></p>
+    </div>
+  </div>
+
+  <div class="modal-content">
+  <span class="modal-close">&times;</span>
+  
+  <!-- SLIDER DE FOTOS -->
+  <div class="modal-slider">
+    <button class="slider-btn prev">⟨</button>
+    <img id="modalImg" src="" alt="Cachorro">
+    <button class="slider-btn next">⟩</button>
+  </div>
+
+  <!-- INFO DEL CACHORRO -->
+  <h3 id="modalRaza"></h3>
+  <p><b>Edad:</b> <span id="modalEdad"></span></p>
+  <p><b>Vacunas:</b> <span id="modalVacunas"></span></p>
+  <p><b>Precio:</b> <span id="modalPrecio"></span></p>
+  <p><b>Cuidados:</b> <span id="modalCuidados"></span></p>
+
+  <!-- NUEVA SECCIÓN DE DETALLE -->
+  <div class="modal-extra">
+    <h4>🐕 Descripción</h4>
+    <p id="modalDescripcion">Criado en un ambiente familiar, muy sociable y cariñoso.</p>
+    
+    <h4>💉 Salud</h4>
+    <ul>
+      <li>Vacunas completas</li>
+      <li>Desparasitado</li>
+      <li>Con carnet veterinario</li>
+    </ul>
+
+    <h4>🚚 Entrega & Pago</h4>
+    <p>Aceptamos Nequi, Daviplata, Bancolombia o efectivo. Entregamos en tu domicilio o puedes recogerlo en nuestro criadero.</p>
+  </div>
+
+  <!-- CTA BOTONES -->
+  <div class="modal-cta">
+    <a href="https://wa.me/573001112233?text=Quiero%20comprar%20este%20cachorro" 
+       target="_blank" class="btn-primary">💬 Comprar ahora</a>
+    <a href="#contacto" class="btn-secondary">📩 Pedir más info</a>
+  </div>
+
+  <!-- URGENCIA -->
+  <div class="modal-urgencia">
+    ⏳ Solo quedan <b>2</b> cachorros disponibles de esta camada.
+  </div>
+</div>
+
+  <!-- TESTIMONIOS -->
+  <section id="testimonios" data-aos="fade-up">
+    <h2>Lo que dicen nuestros clientes 🐾</h2>
+    <div class="testimonios-grid">
+      <div class="testimonio">
+        <p>"Compramos a Rocky en PetLovers y ahora es parte de la familia. ¡Excelente atención!"</p>
+        <span>- Laura & Rocky 🐶</span>
+      </div>
+      <div class="testimonio">
+        <p>"Me entregaron a mi Pug con todas las vacunas y muy bien cuidado. ¡Recomendados!"</p>
+        <span>- Andrés 🐾</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECOMENDACIONES -->
+  <section class="recomendaciones" id="recomendaciones">
+    <h2 data-aos="fade-up">Consejos para nuevos dueños 🐾</h2>
+    <div class="flip-grid">
+      <div class="flip-card" data-aos="flip-left" data-aos-delay="100">
+        <div class="flip-inner">
+          <div class="flip-front">🐕 Alimentación</div>
+          <div class="flip-back">Usa croquetas de calidad según la edad del cachorro.</div>
+        </div>
+      </div>
+      <div class="flip-card" data-aos="flip-left" data-aos-delay="200">
+        <div class="flip-inner">
+          <div class="flip-front">💉 Vacunas</div>
+          <div class="flip-back">Mantén al día su calendario de vacunas y desparasitaciones.</div>
+        </div>
+      </div>
+      <div class="flip-card" data-aos="flip-left" data-aos-delay="300">
+        <div class="flip-inner">
+          <div class="flip-front">🏃‍♂️ Ejercicio</div>
+          <div class="flip-back">Dedica tiempo a paseos y juegos para su desarrollo.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto" data-aos="fade-up">
+    <h2>Contacto</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <select required>
+        <option value="">Selecciona un cachorro</option>
+        <option value="Labrador">Labrador Retriever</option>
+        <option value="Pug">Pug Francés</option>
+        <option value="Beagle">Beagle</option>
+      </select>
+      <textarea placeholder="Tu mensaje" required></textarea>
+      <button type="submit" class="btn-primary">Enviar</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer data-aos="fade-in">
+    <p>© 2025 PetLovers - Todos los derechos reservados | Pagos seguros 💳🐾</p>
+  </footer>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a href="https://wa.me/573001112233?text=Hola%20quiero%20información%20sobre%20los%20cachorros" 
+     class="btn-whatsapp" target="_blank" data-aos="zoom-in">💬</a>
+
+  <!-- JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
